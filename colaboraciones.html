@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Prueba, colaboraciones</title>
+<meta name="claude:search" content="Página de prueba de una sección de colaboraciones para un estudio de fotografía: una banda celeste con seis fotos y una palabra gigante fija que solo se ve cuando la banda pasa por detrás. Las fotos se agrandan al instante al pasar el mouse.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#d9b0bb;--shine:#c6e03d;--ink:#1b1b1b;--bur:#66012b;--sky:#adc3de;--cream:#F8F7F3;--yel:#eeff63}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:clip}
+body{background:var(--cream);color:var(--ink);font-family:'Inter',sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--bur);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.pre,.post{height:100vh;display:flex;align-items:center;justify-content:center;font-size:13px;text-align:center;padding:24px}
+.pre span,.post span{max-width:360px;line-height:1.5}
+</style>
+<section class="pre"><span>Zona anterior de la home. Hacé scroll hacia abajo. [página de prueba]</span></section>
+
+<style>
+.band{position:relative;height:105vh;min-height:700px;background:var(--bg);clip-path:inset(0)}
+.word{position:fixed;left:0;top:75vh;transform:translateY(-100%);margin:0;padding:0;font-family:'Cormorant Garamond',serif;font-weight:300;line-height:.8;letter-spacing:-.05em;white-space:nowrap;color:var(--bur);pointer-events:none;visibility:hidden}
+.word.on{visibility:visible}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+.word{background-image:linear-gradient(65deg,var(--bur) 0,var(--bur) 43%,var(--shine) 50%,var(--bur) 57%,var(--bur) 100%);background-size:260% 100%;padding:.2em .08em .2em 0;background-position:var(--sx,100%) 0;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+}
+@media (prefers-reduced-motion:reduce){.word{background-image:none;color:var(--bur);-webkit-text-fill-color:var(--bur)}}
+.g{display:contents}
+.word .l{display:inline}
+.word .br{display:inline}
+.row{position:absolute;left:0;right:0;top:30vh;display:flex;justify-content:center;align-items:flex-end;gap:16px;padding:0 12px;z-index:2}
+.ph{position:relative;flex:0 0 auto;transform-origin:50% 100%;transition:transform .08s linear;display:block}
+.ph img{display:block;height:min(37vh,340px);aspect-ratio:2/3;width:auto;object-fit:cover}
+.ph:hover{transform:scale(1.35);z-index:10}
+.ph span{position:absolute;left:0;right:0;bottom:0;padding:24px 10px 8px;font-size:11px;line-height:1.35;color:#fff;background:linear-gradient(to top,rgba(27,27,27,.75),rgba(27,27,27,0));opacity:0;transition:opacity .08s}
+.ph:hover span{opacity:1}
+.note{position:absolute;left:24px;bottom:24px;max-width:300px;font-size:13px;line-height:1.5}
+@media (max-width:899px){
+.word{top:50%;transform:translateY(-50%);line-height:.615;letter-spacing:-.07em;left:-.1em;padding:.2em .15em .2em 0}.word .l{display:block}
+.band{height:auto;min-height:0;padding:30vw 0 40vw}
+.row{position:relative;top:auto;display:grid;grid-template-columns:repeat(4,1fr);column-gap:1.5vw;row-gap:4vw;padding:0 1.5vw;align-items:end}
+.g{display:contents}
+.ph{width:100%}
+.ph img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
+.g1 .ph{grid-area:1/3}
+.g2 .ph:nth-child(1){grid-area:2/1}.g2 .ph:nth-child(2){grid-area:2/2}
+.g3 .ph{grid-area:3/4}
+.g4 .ph:nth-child(1){grid-area:4/2}.g4 .ph:nth-child(2){grid-area:4/3}
+.note{position:relative;left:auto;bottom:auto;margin:24vw 6vw 0;max-width:none;z-index:2}
+}
+@media (min-width:900px){.word{top:50%;transform:translateY(-50%)}}
+@media (hover:none){.ph:active{transform:scale(1.35);z-index:10}}
+</style>
+<section class="band" id="colab">
+<div class="row">
+<div class="g g1"><a class="ph" href="#"><img src="img/elleacc.jpg" alt="Elle Accesorios"><span>Elle Accesorios<br>Asistencia de estilismo</span></a></div>
+<div class="g g2"><a class="ph" href="#"><img src="img/elleat.jpg" alt="Elle Anticipo Colección"><span>Elle Anticipo Colección<br>Asistencia de estilismo</span></a><a class="ph" href="#"><img src="img/verano.jpg" alt="Elle Verano"><span>Elle Verano<br>Asistencia de estilismo</span></a></div>
+<div class="g g3"><a class="ph" href="#"><img src="img/ellemin.jpg" alt="Elle Nuevo Minimalismo"><span>Elle Nuevo Minimalismo<br>Asistencia de estilismo</span></a></div>
+<div class="g g4"><a class="ph" href="#"><img src="img/folk.jpg" alt="Elle Folk and Chic"><span>Elle Folk and Chic<br>Asistencia de estilismo</span></a><a class="ph" href="#"><img src="img/elleai.jpg" alt="Elle Alto Invierno"><span>Elle Alto Invierno<br>Asistencia de estilismo</span></a></div>
+</div>
+<p class="note">[Texto que explica qué son las colaboraciones.] Producciones editoriales para Elle Argentina, con asistencia de estilismo.</p>
+<h2 class="word" id="word" aria-label="Colaboraciones"><span class="l">CO</span><span class="l br">LABO</span><span class="l br">RACIO</span><span class="l br">NES</span></h2>
+</section>
+
+<section class="post"><span>Zona posterior de la home. [página de prueba]</span></section>
+
+<script>
+(function(){
+var w=document.getElementById('word');
+function fit(){
+  w.style.fontSize='100px';
+  var mob=window.innerWidth<900,base=0;
+  if(mob){var ls=w.querySelectorAll('.l');for(var i=0;i<ls.length;i++){base=Math.max(base,ls[i].getBoundingClientRect().width)}}
+  else{base=w.getBoundingClientRect().width}
+  var vw=document.documentElement.clientWidth;
+  w.style.fontSize=(100*vw*(mob?.93:1)/base)+"px";
+  w.classList.add('on');
+}
+var band=document.getElementById('colab'),tick=false;
+function sweep(){
+  tick=false;
+  var r=band.getBoundingClientRect(),vh=window.innerHeight;
+  var p=(vh-r.top)/(vh+r.height);p=Math.max(0,Math.min(1,(p-.15)/.45));
+  w.style.setProperty('--sx',(100-p*100)+'%');
+}
+function onS(){if(!tick){tick=true;requestAnimationFrame(sweep)}}
+window.addEventListener('scroll',onS,{passive:true});
+window.addEventListener('resize',onS);
+function go(){fit();sweep()}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}else{window.addEventListener('load',go)}
+window.addEventListener('resize',fit);
+})();
+</script>
+</body>
+</html>
