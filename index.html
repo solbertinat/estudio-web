@@ -517,7 +517,7 @@ var quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,celu=$('.celu')
 function U(){return celu.offsetWidth/390}
 /* Fotos: 0 Blockette, 1 Alice, 2 RM1 horizontal, 3 Unspoken, 4 Mini RM, 5 Bosco, 6 Harry, 7 RM1 vertical, 8 Sofoco */
 var T=window.TRABAJOS,PAG={'Harry’s House':'harry','Blockette':'blockette','Bosco':'bosco','RM1':'rm1','Alice in Fashionland':'alice','Mini RM':'minirm','Unspoken Language':'maga','Sofoco':'sofoco'};
-function foto(i,x){var t=T[i],f=t.foto;return'<button type="button" class="fo" data-i="'+i+'" aria-label="'+t.nombre+'"'+(x||'')+'><img src="img/trabajos/'+f[0]+'" width="'+f[1]+'" height="'+f[2]+'" alt="" draggable="false"></button>'}
+function foto(i,x){var t=T[i],f=t.foto;return'<button type="button" class="fo" data-i="'+i+'" aria-label="'+t.nombre+'" style="width:100%;aspect-ratio:'+f[1]+'/'+f[2]+'"'+(x||'')+'><img src="img/trabajos/'+f[0]+'" width="'+f[1]+'" height="'+f[2]+'" alt="" draggable="false"></button>'}
 function al(i){return T[i].foto[2]/T[i].foto[1]}
 /* Orden 1: dos columnas que empiezan y terminan a la misma altura. El ancho de cada una se calcula para que cierre justo, sin recortar */
 /* Collage/* Collage: posiciones que armo Sol (hoja de 390): x, y, ancho. Blockette toca el borde derecho; Bosco y Maga, el izquierdo */
@@ -612,7 +612,7 @@ $('.ld').addEventListener('click',function(e){var b=e.target.closest('button');i
 /* Cada pieza del collage en su lugar (hoja de 390) */
 celu.dataset.ray='blancas';$$('.mov',CO).forEach(function(e){var b=e.dataset.b.split(',');[['--x',b[0]],['--y',b[1]],['--w0',b[2]],['--dx',0],['--dy',0],['--t',1]].forEach(function(p){e.style.setProperty(p[0],p[1])})});
 medir();luz();if(R.classList.contains('cargando'))carga();
-var aw=innerWidth;addEventListener('resize',function(){if(innerWidth!==aw){aw=innerWidth;medir()}luz()});if(d.fonts){d.fonts.load('100px "Risolv Titulos"').then(medir);d.fonts.ready.then(medir)}
+var aw=innerWidth;addEventListener('resize',function(){if(innerWidth!==aw){aw=innerWidth;medir()}luz()});if(d.fonts){d.fonts.load('100px "Risolv Titulos"').then(medir);d.fonts.ready.then(medir)}addEventListener('load',medir);
 })();
 </script>
 </template>
