@@ -1,0 +1,10 @@
+/* Base comun de Todos los trabajos y de cada trabajo */
+@font-face{font-family:'Risolv Titulos';src:url(../tipografia/risolv-titulos.woff) format('woff');font-display:swap}
+:root{--crema:#F8F7F3;--tinta:#1b1b1b;--bur:#66012b;--rosa:#d9b0bb;--lima:#c6e03d;--azul:#073d6b;--cel:#adc3de;--coral:#E4572E;--m:clamp(20px,2.93vw,56px);
+ --tit:'Risolv Titulos','Bodoni Moda','Cormorant Garamond',serif;--serif:'Cormorant Garamond',serif;--ch:'Roboto Flex',Inter,sans-serif}
+*{box-sizing:border-box;margin:0}html{scrollbar-width:none;background:var(--crema)}html::-webkit-scrollbar{display:none}
+body{background:var(--crema);color:var(--tinta);font:400 11.5px/1.75 var(--ch);font-stretch:151%;letter-spacing:.035em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:auto}button{font:inherit;font-stretch:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+:focus-visible{outline:2px solid var(--azul);outline-offset:4px}
+.lk{text-decoration:underline 1px transparent;text-underline-offset:.45em;transition:text-decoration-color .2s}.lk:hover,.lk[aria-pressed=true],.lk[aria-current]{text-decoration-color:currentColor}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

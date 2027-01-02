@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trabajo | RISOLV STUDIO</title><link rel="icon" href="img/icono.svg" type="image/svg+xml"><link rel="icon" href="img/icono.png" sizes="96x96"><link rel="apple-touch-icon" href="img/icono-celu.png"><script>(function(){var q=matchMedia('(prefers-color-scheme:dark)');function f(){[].forEach.call(document.querySelectorAll('link[rel=icon]'),function(l){l.href=l.getAttribute('href').replace(/icono(-oscuro)?\./,q.matches?'icono-oscuro.':'icono.')})}f();q.addEventListener('change',f)})()</script><meta property="og:type" content="website"><meta property="og:site_name" content="RISOLV STUDIO"><meta property="og:title" content="Trabajos | RISOLV STUDIO"><meta property="og:description" content="Todos los trabajos de RISOLV STUDIO: producción integral, fotografía y estilismo."><meta property="og:image" content="https://solbertinat.github.io/estudio-web/img/compartir.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#F8F7F3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,600&family=Roboto+Flex:wdth,wght@151,300;151,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@28,400&display=swap">
+<link rel="stylesheet" href="trabajos/proyectos.css">
+<style>
+/* Encabezado minimo: se lee sobre crema y sobre cualquier foto */
+.cab{position:fixed;z-index:30;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:5px var(--m);background:var(--crema)}.cab>*{min-height:44px;display:flex;align-items:center}
+
+/* Las fotos van sueltas por toda la pantalla, en grupos: grandes, chicas, alguna que se pisa y alguna que llega al borde */
+:root{--w:min(100vw - 2*var(--m),150vh);--u:min(1vw,2.05vh);--aire:clamp(60px,6.6vw,130px)}
+.b{width:var(--w);margin:var(--aire) auto 0}.b.col{width:auto}.col>div{position:relative;width:calc(100*var(--u));height:calc(var(--h)*var(--u));margin:0 auto}
+figure{position:relative;min-width:0}.clip{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.js .b figure:not(.on) .clip{visibility:hidden}.col figure{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--y)*var(--u));width:calc(var(--a)*var(--u))}.col .chica{z-index:1}.film{display:block;width:100%;aspect-ratio:16/9;background:var(--tinta)}figure img{background:rgba(27,27,27,.05)}.js .b figure:not(.on) img{clip-path:inset(100% 0 0 0)}.b figure img{clip-path:inset(0);transition:clip-path .8s cubic-bezier(.3,.6,.2,1)}
+h1{font:400 min(clamp(40px,4.5vw,86px),calc(100cqw/var(--l)/.6))/1.02 'Bodoni Moda',var(--serif);font-stretch:100%;letter-spacing:-.025em;text-wrap:balance}h1 .sub{display:block;font:400 clamp(22px,1.9vw,36px)/1.1 var(--serif);letter-spacing:0;text-transform:none;margin-top:.55em}h1 .sub,.sig a b,.cred dd{font-variant-numeric:lining-nums}
+.dat{display:grid;align-content:start;gap:20px;max-width:400px}.dat p{text-wrap:pretty}
+/* Portadas */
+main{padding-top:clamp(58px,4.6vw,88px)}.hero{width:var(--w);margin:0 auto}.hero figure img{clip-path:none!important}.tx{container-type:inline-size;min-width:0}.tx .dat{margin-top:clamp(30px,2.9vw,54px)}
+.hero.foto{width:auto;display:grid;grid-template-columns:40vw minmax(0,1fr);column-gap:10vw;padding:0 var(--m) 0 7vw;align-items:center}.hero.foto.hz{display:block;padding:0}.hero.foto:not(.hz) figure{width:min(100%,calc(88vh*var(--r)))}.hero.foto.hz figure{width:min(74vw,calc(86vh*var(--r)))}.hero.foto.hz .bajo{width:var(--w);margin-inline:auto}
+/* texto debajo de la portada: titulo a la izquierda y texto pegado */
+.bajo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(34px,3.6vw,68px);margin-top:clamp(28px,2.6vw,48px)}.bajo .dat{margin-top:.5em}
+/* Bloques */
+/* Revista: las paginas se pasan de costado, con la mano, el mouse o las flechas */
+.hero.revista{width:auto;padding-top:clamp(14px,1.2vw,24px)}.hero.revista .bajo{width:var(--w);margin:0 auto clamp(30px,3vw,56px)}.rev{display:flex;align-items:flex-start;gap:clamp(12px,1.25vw,24px);padding:0 var(--m);overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:0 var(--m);scrollbar-width:none;cursor:grab;outline-offset:-3px}.rev::-webkit-scrollbar{display:none}.rev.tira{cursor:grabbing;scroll-snap-type:none;user-select:none}.rev figure{flex:none;width:calc(min(60vh,720px)*var(--r));scroll-snap-align:start}.rev figure img{pointer-events:none}.rev figcaption{padding-top:10px}.ctr{align-items:center;display:flex;justify-content:space-between;padding:14px var(--m) 0}.ctr div{display:flex;gap:26px}.ctr button{min-height:44px}.ctr button:disabled{opacity:.3;cursor:default}
+.vd{position:relative;aspect-ratio:16/9;background:var(--tinta);display:grid;place-items:center;color:var(--crema);overflow:hidden}.vd iframe,.vd button,.vd img{position:absolute;inset:0;width:100%;height:100%;border:0}.vd img{object-fit:contain;opacity:.55}.vd button{display:grid;place-items:center;text-align:center}.vd .vv{position:relative;font-size:14px;padding:13px 22px;border:1px solid currentColor}.video h2{font:600 clamp(24px,1.9vw,36px)/1 var(--serif);margin-bottom:16px}
+.pes{display:flex;gap:30px}.pes a{font-size:14px;min-height:44px;display:flex;align-items:center}
+.oscuro.b{margin-top:0;padding-top:var(--aire);background:var(--tinta)}.oscuro.pri{margin-top:var(--aire)}.oscuro.ult{padding-bottom:var(--aire)}
+/* Cierre */
+.cierre{width:var(--w);margin:clamp(90px,8.4vw,160px) auto 0;padding-bottom:60px}.cred{text-align:center}.cierre h2{font:600 clamp(28px,2.3vw,44px)/1 var(--serif);letter-spacing:0}
+.cred dl{display:grid;gap:22px;margin-top:30px}.cred dt{text-wrap:balance}.cred dd{margin:2px 0 0;font:400 clamp(21px,1.65vw,31px)/1.2 var(--serif);letter-spacing:0;text-wrap:balance}
+.otros{margin-top:clamp(130px,13vw,250px);padding-top:clamp(40px,3.6vw,68px);border-top:1px solid rgba(27,27,27,.22);text-align:center}.de{margin-top:8px}.sig{display:flex;justify-content:center;gap:clamp(36px,5vw,96px);margin-top:clamp(26px,2.4vw,46px)}.sig a{display:grid;gap:12px;align-content:start;justify-items:center}.sig img{width:auto;height:clamp(240px,21vw,400px)}.sig b{max-width:11em}.sig b{font:600 clamp(21px,1.65vw,31px)/1.05 var(--serif);letter-spacing:0;text-wrap:balance}
+
+@media(max-width:899px){.cab{padding:5px var(--m)}
+ :root{--w:calc(100vw - 2*var(--m));--u:1vw;--aire:54px}.col>div{height:calc(var(--mh)*1vw)}.col figure{left:calc(var(--mx)*1vw);top:calc(var(--my)*1vw);width:calc(var(--ma)*1vw)}main{padding-top:54px}.hero.foto{display:block;padding:0 var(--m)}.hero.foto.hz{padding:0}.hero.foto:not(.hz) figure{width:100vw;margin-left:calc(-1*var(--m))}.hero.foto.hz figure{width:100vw}h1{font-size:min(12vw,calc(100cqw/var(--l)/.6))}h1 .sub{font-size:25px}.hero.foto .tx{margin-top:30px}.tx .dat,.bajo .dat{margin-top:24px;max-width:none}.bajo{display:block}
+.rev figure{width:min(78vw,calc(60vh*var(--r)))}
+.sig{gap:16px}.sig a{flex:1 1 0;min-width:0;align-content:start}.sig img{width:100%;height:auto}}
+</style></head><body>
+<nav class="cab" aria-label="Trabajo"><a class="lk" href="trabajos.html">← Volver a trabajos</a></nav>
+<main></main>
+<script src="trabajos/proyectos.js"></script><script src="trabajos/medidas.js"></script>
+<script>
+(function(){
+var d=document,R=d.documentElement,$=function(s,p){return(p||d).querySelector(s)},$$=function(s,p){return[].slice.call((p||d).querySelectorAll(s))},M=window.MEDIDAS,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var id=new URLSearchParams(location.search).get('proyecto'),p=PROYECTOS[Math.max(0,PROYECTOS.findIndex(function(p){return p.id===id}))];
+R.classList.add('js');R.style.setProperty('--k',p.tinta);d.title=todo(p)+' | RISOLV STUDIO';
+function todo(q){return q.nombre+(q.sub?' – '+q.sub:'')}
+var primera=0;function med(n){var m=M[p.id+'/'+n];if(!m)throw Error('sin medida '+p.id+'/'+n);return m}
+function foto(n,st){var m=med(n);return'<figure data-f="'+n+'" class="'+(m[0]>m[1]?'hz':'')+'" style="--r:'+(m[0]/m[1]).toFixed(4)+';'+(st||'')+'"><img src="img/proyectos/'+p.id+'/'+n+'.webp" width="'+m[0]+'" height="'+m[1]+'" alt="'+p.nombre+'"'+(primera++>1?' loading="lazy"':'')+'>'+(p.clips?'<video class="clip" src="img/proyectos/'+p.id+'/'+n+'.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>':'')+'</figure>'}
+/* el titulo mas largo entra igual */
+p.nombre=p.nombre.replace(/ (\d+)$/,'\u00a0$1');var largo=Math.max.apply(0,p.nombre.split(' ').map(function(w){return w.length}));
+var h1='<h1 style="--l:'+largo+'">'+p.nombre+(p.sub?'<span class="sub">'+p.sub+'</span>':'')+'</h1>',dat='<div class="dat"><p class="rl">'+p.rol+(p.anio?'<br>'+p.anio:'')+'</p><p>'+p.texto+'</p>'+(p.pestanas?'<div class="pes">'+p.pestanas.map(function(x){return'<a class="lk" style="text-decoration-color:currentColor" href="#'+x+'">'+x+'</a>'}).join('')+'</div>':'')+'</div>';
+function video(v,f){return'<div class="vd">'+(f?'<img src="img/proyectos/'+p.id+'/'+f+'.webp" alt="">':'')+(v?'<button data-v="'+v+'" aria-label="Reproducir video"><span class="vv">Ver el video</span></button>':'')+'</div>'}
+var html=p.bloques.map(function(b,k){var o=b.oscuro?' oscuro'+(p.bloques[k+1]?'':' ult')+(p.bloques[k-1].oscuro?'':' pri'):'';
+  if(b.hero==='video')return'<header class="hero video">'+video(b.v,b.f)+'<div class="bajo"><div class="tx">'+h1+'</div>'+dat+'</div></header>';
+  if(b.hero==='revista')return'<header class="hero revista"><div class="bajo"><div class="tx">'+h1+'</div>'+dat+'</div><div class="rev" tabindex="0" role="region" aria-label="Páginas">'+b.f.map(function(n){return foto(n).replace('</figure>',(b.pie&&b.pie[n]?'<figcaption>'+b.pie[n]+'</figcaption>':'')+'</figure>')}).join('')+'</div><div class="ctr"><span></span><div><button class="lk" data-p="-1">← Anterior</button><button class="lk" data-p="1">Siguiente →</button></div></div></header>';
+  if(b.hero){var hz=med(b.f)[0]>med(b.f)[1];return'<header class="hero foto'+(hz?' hz':'')+'">'+foto(b.f)+(hz?'<div class="bajo"><div class="tx">'+h1+'</div>'+dat+'</div>':'<div class="tx">'+h1+dat+'</div>')+'</header>'}
+  var at=' class="b'+(b.col?' col':'')+o+'"'+(b.ancla?' id="'+b.ancla+'"':'');
+  if(b.col){var mx=Math.max.apply(0,b.col.map(function(c){return c[3]}));return'<section'+at+'><div style="--h:'+b.h+';--mh:'+b.mh+'">'+b.col.map(function(c){var f=foto(c[0],'--x:'+c[1]+';--y:'+c[2]+';--a:'+c[3]+';--mx:'+c[4]+';--my:'+c[5]+';--ma:'+c[6]);return c[3]<mx?f.replace('class="','class="chica '):f}).join('')+'</div></section>'}
+  return'<section'+at+'><div class="video"><h2>'+b.t+'</h2>'+(b.film?'<video class="film" controls playsinline preload="none" poster="img/proyectos/'+p.id+'/'+b.f+'.webp" src="img/proyectos/'+b.film+'"></video>':video(b.video,b.f))+'</div></section>'}).join('');
+var SE=PROYECTOS.filter(function(q){return q.sec===p.sec}),j=SE.indexOf(p),n=SE.length,an=SE[(j+n-1)%n],si=SE[(j+1)%n],lk=function(q,t){var m=M[q.id+'/'+q.portada];return'<a href="?proyecto='+q.id+'"><img src="img/proyectos/'+q.id+'/'+q.portada+'.webp" width="'+m[0]+'" height="'+m[1]+'" alt="" loading="lazy"><span>'+t+'</span><b>'+todo(q)+'</b></a>'};
+html+='<footer class="cierre"><section class="cred"><h2>Créditos</h2><dl>'+[[p.rol,'RISOLV STUDIO']].concat(p.creditos||[]).map(function(c){return'<div><dt>'+c[0]+'</dt><dd>'+c[1]+'</dd></div>'}).join('')+'</dl></section><section class="otros"><h2>Otros trabajos</h2><p class="de">'+{integral:'Producciones integrales',foto:'Fotografía o estilismo',colab:'Colaboraciones'}[p.sec]+'</p><nav class="sig" aria-label="Otros trabajos">'+lk(an,'← Anterior')+lk(si,'Siguiente →')+'</nav></section></footer>';
+$('main').innerHTML=html;
+
+/* fotos: se descubren de abajo hacia arriba, una vez */
+if(quieto)$$('figure').forEach(function(f){f.classList.add('on')});else{var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{rootMargin:'0px 0px 6% 0px',threshold:.01});$$('figure').forEach(function(f){io.observe(f)})}
+
+/* clips mudos: corren solo mientras se ven */
+if(!quieto&&p.clips){var ic=new IntersectionObserver(function(e){e.forEach(function(x){var v=x.target;if(x.isIntersecting){v.muted=true;var k=v.play();if(k)k.catch(function(){})}else v.pause()})},{threshold:.2});$$('.clip').forEach(function(v){ic.observe(v)})}
+
+/* revista: arrastrar, flechas del teclado y botones */
+var rv=$('.rev');if(rv){var F=$$('figure',rv),ct=$('.ctr span'),bt=$$('.ctr button'),cual=function(){var fin=rv.scrollLeft>=rv.scrollWidth-rv.clientWidth-4;if(fin)return F.length-1;var x=rv.scrollLeft,m=0;F.forEach(function(f,i){if(f.offsetLeft-F[0].offsetLeft<=x+f.offsetWidth*.5)m=i});return m},pinta=function(){var x=rv.scrollLeft,t=rv.scrollWidth-rv.clientWidth;ct.textContent=F.length+' páginas';bt[0].disabled=x<4;bt[1].disabled=x>t-4},ir=function(n){var v=F[Math.max(0,Math.min(F.length-1,n))];rv.scrollTo({left:v.offsetLeft-F[0].offsetLeft,behavior:quieto?'instant':'smooth'})};
+bt.forEach(function(b){b.addEventListener('click',function(){var c=cual(),x=F[c].offsetLeft-F[0].offsetLeft;ir(+b.dataset.p>0?c+1:(rv.scrollLeft>x+4?c:c-1))})});rv.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();ir(cual()+1)}if(e.key==='ArrowLeft'){e.preventDefault();ir(cual()-1)}});rv.addEventListener('scroll',pinta,{passive:true});
+var ag=null;rv.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button===0)ag={x:e.clientX,s:rv.scrollLeft}});addEventListener('pointermove',function(e){if(!ag)return;rv.classList.add('tira');rv.scrollLeft=ag.s-(e.clientX-ag.x)});addEventListener('pointerup',function(){if(!ag)return;ag=null;rv.classList.remove('tira')});rv.addEventListener('dragstart',function(e){e.preventDefault()});setTimeout(pinta,0);addEventListener('resize',pinta);addEventListener('load',pinta)}
+
+/* el video se carga recien al tocarlo */
+d.addEventListener('click',function(e){var b=e.target.closest('[data-v]');if(b)b.parentNode.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&rel=0" title="'+p.nombre+'" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>'});
+$('.cab a').href='trabajos.html#'+p.id;
+})();
+</script></body></html>
